@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\paymentmethodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\paymentmethodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\updateorderstatuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\updateorderstatuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getpaymentmethodbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getpaymentmethodbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getordersforuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getordersforuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getorderbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getorderbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getdeliverymethodsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getdeliverymethodsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getallordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\getallordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\createordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\handlers\\orderhandlers\\createordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\commands\\ordercommands\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\commands\\ordercommands\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mappings\\identity\\identitymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mappings\\identity\\identitymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mappings\\redis\\basketprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mappings\\redis\\basketprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mappings\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mappings\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mappings\\paymentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mappings\\paymentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mappings\\ordermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mappings\\ordermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\ipaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\ipaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\ipaymentstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\ipaymentstrategyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\ipaymentmethodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\ipaymentmethodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\iimageuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\iimageuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\dtos\\identity\\useraddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\dtos\\identity\\useraddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\dtos\\identity\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\dtos\\identity\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\dtos\\identity\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\dtos\\identity\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\dtos\\identity\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\dtos\\identity\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}|Talabat.Infrastructure\\Talabat.Infrastructure.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.infrastructure\\context\\identitycontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}|Talabat.Infrastructure\\Talabat.Infrastructure.csproj|solutionrelative:talabat.infrastructure\\context\\identitycontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28B380EE-F081-4617-9CD1-B8C26CD9500B}|Talabat.Api\\Talabat.Api.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.api\\areas\\admin\\controllers\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28B380EE-F081-4617-9CD1-B8C26CD9500B}|Talabat.Api\\Talabat.Api.csproj|solutionrelative:talabat.api\\areas\\admin\\controllers\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\notifications\\implementations\\productnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\notifications\\implementations\\productnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28B380EE-F081-4617-9CD1-B8C26CD9500B}|Talabat.Api\\Talabat.Api.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.api\\extensions\\dataservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28B380EE-F081-4617-9CD1-B8C26CD9500B}|Talabat.Api\\Talabat.Api.csproj|solutionrelative:talabat.api\\extensions\\dataservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\mediatordesignpattern\\commands\\productcommands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\mediatordesignpattern\\commands\\productcommands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|c:\\users\\options\\source\\repos\\presentation\\talabat.api\\talabat.application\\notifications\\observers\\emailnotificationobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6604113D-07E4-495E-B0FA-4A181284FA1E}|Talabat.Application\\Talabat.Application.csproj|solutionrelative:talabat.application\\notifications\\observers\\emailnotificationobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:15:15.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:15:04.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:59.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentMethodService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\PaymentMethodService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\PaymentMethodService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\PaymentMethodService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\PaymentMethodService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:53.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\EmailService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\EmailService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:48.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Services\\CurrentUserService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "Talabat.Application\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:39.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateOrderStatusCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\UpdateOrderStatusCommandHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\UpdateOrderStatusCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\UpdateOrderStatusCommandHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\UpdateOrderStatusCommandHandler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:25.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetPaymentMethodByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetPaymentMethodByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetPaymentMethodByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetPaymentMethodByIdQueryHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetPaymentMethodByIdQueryHandler.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:22.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetOrdersForUserQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrdersForUserQueryHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrdersForUserQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrdersForUserQueryHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrdersForUserQueryHandler.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:19.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetOrderByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrderByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrderByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrderByIdQueryHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetOrderByIdQueryHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:10.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetDeliveryMethodsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetDeliveryMethodsQueryHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetDeliveryMethodsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetDeliveryMethodsQueryHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetDeliveryMethodsQueryHandler.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:14:06.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetAllOrdersQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetAllOrdersQueryHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetAllOrdersQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetAllOrdersQueryHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\GetAllOrdersQueryHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:13:53.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateOrderCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\CreateOrderCommandHandler.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\CreateOrderCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\CreateOrderCommandHandler.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Handlers\\OrderHandlers\\CreateOrderCommandHandler.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwEoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:12:48.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Commands\\OrderCommands\\CreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Commands\\OrderCommands\\CreateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Commands\\OrderCommands\\CreateOrderCommand.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Commands\\OrderCommands\\CreateOrderCommand.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:12:36.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdentityMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\Identity\\IdentityMappingProfile.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Mappings\\Identity\\IdentityMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\Identity\\IdentityMappingProfile.cs",
+              "RelativeToolTip": "Talabat.Application\\Mappings\\Identity\\IdentityMappingProfile.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:06:05.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BasketProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\Redis\\BasketProfile.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Mappings\\Redis\\BasketProfile.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\Redis\\BasketProfile.cs",
+              "RelativeToolTip": "Talabat.Application\\Mappings\\Redis\\BasketProfile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:05:57.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\ProductMappingProfile.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Mappings\\ProductMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\ProductMappingProfile.cs",
+              "RelativeToolTip": "Talabat.Application\\Mappings\\ProductMappingProfile.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:05:41.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\PaymentMappingProfile.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Mappings\\PaymentMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\PaymentMappingProfile.cs",
+              "RelativeToolTip": "Talabat.Application\\Mappings\\PaymentMappingProfile.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:05:37.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\OrderMappingProfile.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Mappings\\OrderMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Mappings\\OrderMappingProfile.cs",
+              "RelativeToolTip": "Talabat.Application\\Mappings\\OrderMappingProfile.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:05:31.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:03:23.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPaymentStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentStrategy.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IPaymentStrategy.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentStrategy.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IPaymentStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:03:21.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPaymentStrategyFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentStrategyFactory.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IPaymentStrategyFactory.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentStrategyFactory.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IPaymentStrategyFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:03:19.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:03:15.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IPaymentMethodService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentMethodService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IPaymentMethodService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IPaymentMethodService.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IPaymentMethodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:03:07.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IImageUploadService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IImageUploadService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IImageUploadService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IImageUploadService.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IImageUploadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:02:33.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserAddressDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\UserAddressDTO.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\DTOs\\Identity\\UserAddressDTO.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\UserAddressDTO.cs",
+              "RelativeToolTip": "Talabat.Application\\DTOs\\Identity\\UserAddressDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:01:19.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TokenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\TokenDTO.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\DTOs\\Identity\\TokenDTO.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\TokenDTO.cs",
+              "RelativeToolTip": "Talabat.Application\\DTOs\\Identity\\TokenDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:01:13.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\DTOs\\Identity\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\RegisterDTO.cs",
+              "RelativeToolTip": "Talabat.Application\\DTOs\\Identity\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:01:09.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\DTOs\\Identity\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\DTOs\\Identity\\LoginDTO.cs",
+              "RelativeToolTip": "Talabat.Application\\DTOs\\Identity\\LoginDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:01:03.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Api\\Areas\\Admin\\Controllers\\AdminProductsController.cs",
+              "RelativeDocumentMoniker": "Talabat.Api\\Areas\\Admin\\Controllers\\AdminProductsController.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Api\\Areas\\Admin\\Controllers\\AdminProductsController.cs",
+              "RelativeToolTip": "Talabat.Api\\Areas\\Admin\\Controllers\\AdminProductsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwD4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:19:09.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Notifications\\Implementations\\ProductNotifier.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Notifications\\Implementations\\ProductNotifier.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Notifications\\Implementations\\ProductNotifier.cs",
+              "RelativeToolTip": "Talabat.Application\\Notifications\\Implementations\\ProductNotifier.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:15:58.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EmailNotificationObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Notifications\\Observers\\EmailNotificationObserver.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Notifications\\Observers\\EmailNotificationObserver.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Notifications\\Observers\\EmailNotificationObserver.cs",
+              "RelativeToolTip": "Talabat.Application\\Notifications\\Observers\\EmailNotificationObserver.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:55:05.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Talabat.Application\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:00:19.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DataServicesExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Api\\Extensions\\DataServicesExtensions.cs",
+              "RelativeDocumentMoniker": "Talabat.Api\\Extensions\\DataServicesExtensions.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Api\\Extensions\\DataServicesExtensions.cs",
+              "RelativeToolTip": "Talabat.Api\\Extensions\\DataServicesExtensions.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:52:08.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IdentityContextSeed.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Infrastructure\\Context\\IdentityContextSeed.cs",
+              "RelativeDocumentMoniker": "Talabat.Infrastructure\\Context\\IdentityContextSeed.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Infrastructure\\Context\\IdentityContextSeed.cs",
+              "RelativeToolTip": "Talabat.Infrastructure\\Context\\IdentityContextSeed.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:39:46.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Commands\\ProductCommands\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "Talabat.Application\\MediatorDesignPattern\\Commands\\ProductCommands\\CreateProductCommand.cs",
+              "ToolTip": "C:\\Users\\Options\\source\\repos\\Presentation\\Talabat.Api\\Talabat.Application\\MediatorDesignPattern\\Commands\\ProductCommands\\CreateProductCommand.cs",
+              "RelativeToolTip": "Talabat.Application\\MediatorDesignPattern\\Commands\\ProductCommands\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:32:40.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

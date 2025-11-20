@@ -1,0 +1,17 @@
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Application.deps.json
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Application.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Application.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Core.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Infrastructure.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Core.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\bin\Debug\net9.0\Talabat.Infrastructure.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.csproj.AssemblyReference.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.AssemblyInfoInputs.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.AssemblyInfo.cs
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.csproj.CoreCompileInputs.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat..402A36FE.Up2Date
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\refint\Talabat.Application.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\Talabat.Application.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Application\obj\Debug\net9.0\ref\Talabat.Application.dll

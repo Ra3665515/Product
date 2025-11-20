@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Talabat.Api", "Talabat.Api\Talabat.Api.csproj", "{28B380EE-F081-4617-9CD1-B8C26CD9500B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{1C70FAB6-DFBB-4EEC-8132-CCF22C89E728}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Talabat.Core", "Talabat.Core\Talabat.Core.csproj", "{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{4FCC0429-B267-4F08-8DB4-FB9C6873407B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{4170DB15-7C17-44D6-8D5E-769DCC8DBCB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Talabat.Infrastructure", "Talabat.Infrastructure\Talabat.Infrastructure.csproj", "{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Talabat.Application", "Talabat.Application\Talabat.Application.csproj", "{6604113D-07E4-495E-B0FA-4A181284FA1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28B380EE-F081-4617-9CD1-B8C26CD9500B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28B380EE-F081-4617-9CD1-B8C26CD9500B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28B380EE-F081-4617-9CD1-B8C26CD9500B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28B380EE-F081-4617-9CD1-B8C26CD9500B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DDA5E14-1386-47DC-8E0B-84D716C3FECC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6604113D-07E4-495E-B0FA-4A181284FA1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6604113D-07E4-495E-B0FA-4A181284FA1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6604113D-07E4-495E-B0FA-4A181284FA1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6604113D-07E4-495E-B0FA-4A181284FA1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{28B380EE-F081-4617-9CD1-B8C26CD9500B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B8D8CF37-1B9D-4658-8C3B-CD0708E16FB2} = {1C70FAB6-DFBB-4EEC-8132-CCF22C89E728}
+		{7DDA5E14-1386-47DC-8E0B-84D716C3FECC} = {4170DB15-7C17-44D6-8D5E-769DCC8DBCB7}
+		{6604113D-07E4-495E-B0FA-4A181284FA1E} = {4FCC0429-B267-4F08-8DB4-FB9C6873407B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6BC190A-6CE4-4C4A-8299-677589BAEE4B}
+	EndGlobalSection
+EndGlobal

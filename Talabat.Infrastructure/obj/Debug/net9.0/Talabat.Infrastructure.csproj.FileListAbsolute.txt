@@ -1,0 +1,17 @@
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Infrastructure.deps.json
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Infrastructure.runtimeconfig.json
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Infrastructure.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Infrastructure.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Core.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\bin\Debug\net9.0\Talabat.Core.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.AssemblyInfo.cs
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat..4C4F926C.Up2Date
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\refint\Talabat.Infrastructure.dll
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.pdb
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\Talabat.Infrastructure.genruntimeconfig.cache
+C:\Users\Options\source\repos\Presentation\Talabat.Api\Talabat.Infrastructure\obj\Debug\net9.0\ref\Talabat.Infrastructure.dll
